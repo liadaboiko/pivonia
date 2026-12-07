@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Квіткова студія «Півонія» у Львові — букети з доставкою</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat+Alternates:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- шапка -->
+  <header class="header">
+    <div class="container header__inner">
+      <a class="logo" href="#">Півонія</a>
+
+      <!-- галочка пам'ятає, відкрите меню чи закрите -->
+      <input class="nav-toggle" type="checkbox" id="nav-toggle">
+
+      <!-- клік по іконці ставить або знімає галочку -->
+      <label class="burger" for="nav-toggle" aria-label="Відкрити меню">
+        <span></span>
+      </label>
+
+      <nav class="nav">
+        <ul class="menu">
+          <li><a class="menu__link" href="#catalog">Каталог</a></li>
+          <li><a class="menu__link" href="#benefits">Доставка</a></li>
+          <li><a class="menu__link" href="#pricing">Підписка</a></li>
+          <li><a class="menu__link" href="#about">Про нас</a></li>
+          <li><a class="menu__link" href="#reviews">Відгуки</a></li>
+          <li><a class="menu__link" href="#contacts">Контакти</a></li>
+        </ul>
+      </nav>
+
+      <a class="btn btn--primary btn--small header__btn" href="#order">Замовити</a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- перший екран -->
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <h1 class="hero__title">Букети, які говорять за вас</h1>
+          <p class="hero__lead">Авторські букети від львівської флористки. Доставимо по Львову за 2 години.</p>
+          <a class="btn btn--primary hero__btn" href="#catalog">Обрати букет</a>
+          <p class="hero__note">Щодня з 9:00 до 21:00 · Фото букета перед відправкою</p>
+        </div>
+        <div class="hero__photo">
+          <!-- це фото видно одразу, тому без lazy -->
+          <img src="img/hero.jpg" alt="Букет рожевих півоній"
+               width="458" height="458" fetchpriority="high">
+        </div>
+      </div>
+    </section>
+
+    <!-- каталог -->
+    <section class="section" id="catalog">
+      <div class="container">
+        <h2 class="section__title">Наші букети</h2>
+        <p class="section__subtitle">Збираємо кожен букет у день замовлення зі свіжих квітів</p>
+
+        <div class="cards">
+          <article class="card">
+            <div class="card__photo-wrap">
+              <img class="card__photo" src="img/bouquet-1.jpg" alt="Букет «Ніжність»"
+                   width="346" height="259" loading="lazy" decoding="async">
+            </div>
+            <h3 class="card__title">«Ніжність»</h3>
+            <p class="card__text">Піоновидні троянди, еустома, евкаліпт</p>
+            <div class="card__bottom">
+              <span class="card__price">1 450 грн</span>
+              <a class="btn btn--primary btn--small" href="#order">Замовити</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__photo-wrap">
+              <img class="card__photo" src="img/bouquet-2.jpg" alt="Букет «Ранок у Львові»"
+                   width="346" height="259" loading="lazy" decoding="async">
+            </div>
+            <h3 class="card__title">«Ранок у Львові»</h3>
+            <p class="card__text">Кущові троянди, ромашки, зелень</p>
+            <div class="card__bottom">
+              <span class="card__price">1 190 грн</span>
+              <a class="btn btn--primary btn--small" href="#order">Замовити</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__photo-wrap">
+              <img class="card__photo" src="img/bouquet-3.jpg" alt="Букет «Хмаринка»"
+                   width="346" height="259" loading="lazy" decoding="async">
+            </div>
+            <h3 class="card__title">«Хмаринка»</h3>
+            <p class="card__text">Білі гортензії, гвоздики, лізіантус</p>
+            <div class="card__bottom">
+              <span class="card__price">1 690 грн</span>
+              <a class="btn btn--primary btn--small" href="#order">Замовити</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__photo-wrap">
+              <img class="card__photo" src="img/bouquet-4.jpg" alt="Букет «Пудра»"
+                   width="346" height="259" loading="lazy" decoding="async">
+            </div>
+            <h3 class="card__title">«Пудра»</h3>
+            <p class="card__text">15 пудрових троянд у крафтовому пакуванні</p>
+            <div class="card__bottom">
+              <span class="card__price">2 150 грн</span>
+              <a class="btn btn--primary btn--small" href="#order">Замовити</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__photo-wrap">
+              <img class="card__photo" src="img/bouquet-5.jpg" alt="Букет «Для мами»"
+                   width="346" height="259" loading="lazy" decoding="async">
+            </div>
+            <h3 class="card__title">«Для мами»</h3>
+            <p class="card__text">Хризантеми, альстромерії, гіперикум</p>
+            <div class="card__bottom">
+              <span class="card__price">1 290 грн</span>
+              <a class="btn btn--primary btn--small" href="#order">Замовити</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__photo-wrap">
+              <img class="card__photo" src="img/bouquet-6.jpg" alt="Букет «Просто так»"
+                   width="346" height="259" loading="lazy" decoding="async">
+            </div>
+            <h3 class="card__title">«Просто так»</h3>
+            <p class="card__text">Невеликий букет з сезонних квітів</p>
+            <div class="card__bottom">
+              <span class="card__price">890 грн</span>
+              <a class="btn btn--primary btn--small" href="#order">Замовити</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- секція з фоновим фото -->
+    <section class="promo">
+      <div class="container promo__inner">
+        <h2 class="promo__title">Не знаєте, що обрати?</h2>
+        <p class="promo__text">Напишіть Ірині — вона збере букет під ваш привід і бюджет, від 700 грн.</p>
+        <a class="btn btn--primary" href="#order">Написати флористці</a>
+      </div>
+    </section>
+
+    <!-- переваги -->
+    <section class="section section--soft" id="benefits">
+      <div class="container">
+        <h2 class="section__title">Чому обирають нас</h2>
+        <p class="section__subtitle">Дбаємо про ваш букет від магазину до дверей</p>
+
+        <div class="cards">
+          <article class="benefit">
+            <div class="benefit__icon">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 14"/></svg>
+            </div>
+            <h3 class="benefit__title">Доставка за 2 години</h3>
+            <p class="benefit__text">По всьому Львову щодня з 9:00 до 21:00. Доставка від 1 000 грн безкоштовна.</p>
+          </article>
+
+          <article class="benefit">
+            <div class="benefit__icon">
+              <svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><circle cx="12" cy="13.5" r="3.5"/><path d="M8 7l2-3h4l2 3"/></svg>
+            </div>
+            <h3 class="benefit__title">Фото перед відправкою</h3>
+            <p class="benefit__text">Надсилаємо фото готового букета в месенджер, щоб ви побачили його першою.</p>
+          </article>
+
+          <article class="benefit">
+            <div class="benefit__icon">
+              <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><polyline points="3 7 12 13 21 7"/></svg>
+            </div>
+            <h3 class="benefit__title">Листівка в подарунок</h3>
+            <p class="benefit__text">Підпишемо листівку від руки вашими словами. Безкоштовно до кожного букета.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ціни: квіткова підписка -->
+    <section class="section" id="pricing">
+      <div class="container">
+        <h2 class="section__title">Квіткова підписка</h2>
+        <p class="section__subtitle">Свіжі букети вдома чи в офісі без зайвих замовлень. Ціна за місяць</p>
+
+        <div class="pricing__grid">
+
+          <article class="plan">
+            <h3 class="plan__name">Легка</h3>
+            <p class="plan__desc">Щоб удома завжди були квіти</p>
+            <p class="plan__price">1 990 <span>грн</span></p>
+            <ul class="plan__list">
+              <li>2 букети на місяць</li>
+              <li>Доставка щодругого тижня</li>
+              <li>Сезонні квіти</li>
+            </ul>
+            <a class="btn btn--ghost plan__btn" href="#order">Обрати</a>
+          </article>
+
+          <article class="plan plan--featured">
+            <span class="plan__badge">Найпопулярніша</span>
+            <h3 class="plan__name">Щотижня</h3>
+            <p class="plan__desc">Новий букет кожної п'ятниці</p>
+            <p class="plan__price">3 490 <span>грн</span></p>
+            <ul class="plan__list">
+              <li>4 букети на місяць</li>
+              <li>Безкоштовна доставка</li>
+              <li>Листівка до кожного букета</li>
+              <li>Можна обрати улюблені квіти</li>
+            </ul>
+            <a class="btn btn--accent plan__btn" href="#order">Обрати</a>
+          </article>
+
+          <article class="plan">
+            <h3 class="plan__name">Для офісу</h3>
+            <p class="plan__desc">Великі композиції для рецепції</p>
+            <p class="plan__price">5 990 <span>грн</span></p>
+            <ul class="plan__list">
+              <li>4 великі композиції</li>
+              <li>Ваза в подарунок</li>
+              <li>Заміна букета, якщо зів'яв</li>
+            </ul>
+            <a class="btn btn--ghost plan__btn" href="#order">Обрати</a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- про флористку -->
+    <section class="section" id="about">
+      <div class="container about__inner">
+        <div class="about__photo">
+          <img src="img/florist.jpg" alt="Флористка Ірина з букетом"
+               width="424" height="424" loading="lazy" decoding="async">
+        </div>
+        <div class="about__text">
+          <h2 class="section__title">Привіт, я Ірина</h2>
+          <p>Я флористка і засновниця «Півонії». Студію відкрила у 2019 році в маленькому приміщенні на Підзамчі, а сьогодні нас уже четверо.</p>
+          <p>Я сама обираю квіти щоранку і стежу, щоб кожен букет виглядав так, ніби його збирали саме для вашої людини.</p>
+          <div class="facts">
+            <div class="fact">
+              <span class="fact__number">6 років</span>
+              <span class="fact__label">працюємо у Львові</span>
+            </div>
+            <div class="fact">
+              <span class="fact__number">12 000+</span>
+              <span class="fact__label">зібраних букетів</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- секція з фоновим відео -->
+    <section class="hero-video">
+
+      <video class="hero-video__media"
+             src="video/florist.mp4"
+             poster="img/video-poster.jpg"
+             autoplay muted loop playsinline aria-hidden="true"></video>
+
+      <div class="container hero-video__inner">
+        <h2 class="hero-video__title">Кожен букет ми збираємо вручну</h2>
+        <p class="hero-video__text">Свіжі квіти щоранку, жива робота флористки і жодних однакових букетів.</p>
+        <a class="btn btn--primary" href="#catalog">Обрати букет</a>
+      </div>
+
+    </section>
+
+    <!-- відгуки -->
+    <section class="section section--soft" id="reviews">
+      <div class="container">
+        <h2 class="section__title">Відгуки</h2>
+        <p class="section__subtitle">Що кажуть ті, хто вже отримав наші букети</p>
+
+        <div class="cards">
+          <article class="review">
+            <p class="review__stars">★★★★★</p>
+            <p class="review__text">Замовляв букет дружині на річницю, привезли рівно за годину. Фото надіслали заздалегідь, букет вживу ще гарніший.</p>
+            <p class="review__author">Андрій</p>
+          </article>
+
+          <article class="review">
+            <p class="review__stars">★★★★★</p>
+            <p class="review__text">Букет «Ніжність» стояв майже два тижні. Дуже приємно, що листівку підписали від руки.</p>
+            <p class="review__author">Оксана</p>
+          </article>
+
+          <article class="review">
+            <p class="review__stars">★★★★★</p>
+            <p class="review__text">Живу за кордоном і замовила квіти мамі на день народження. Мама плакала від радості, дякую!</p>
+            <p class="review__author">Марта</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- питання-відповіді -->
+    <section class="section" id="faq">
+      <div class="container">
+        <h2 class="section__title">Часті питання</h2>
+
+        <div class="faq">
+          <div class="faq__item">
+            <h3 class="faq__question">Скільки коштує доставка?</h3>
+            <p class="faq__answer">По Львову 150 грн, при замовленні від 1 000 грн доставка безкоштовна.</p>
+          </div>
+          <div class="faq__item">
+            <h3 class="faq__question">Чи можна замовити на конкретний час?</h3>
+            <p class="faq__answer">Так, вкажіть зручну годину при оформленні, і кур'єр приїде у вибраний інтервал.</p>
+          </div>
+          <div class="faq__item">
+            <h3 class="faq__question">Як оплатити?</h3>
+            <p class="faq__answer">Карткою на сайті, Apple Pay, Google Pay або готівкою кур'єру.</p>
+          </div>
+          <div class="faq__item">
+            <h3 class="faq__question">Що, якщо отримувача немає вдома?</h3>
+            <p class="faq__answer">Кур'єр зателефонує і домовиться про інший час або передасть букет сусідам за вашою згодою.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- замовлення: форма і таблиця доставки -->
+    <section class="section section--soft" id="order">
+      <div class="container order__inner">
+
+        <form class="form" action="https://formspree.io/f/ВАШ_КОД" method="post">
+          <h2 class="section__title">Замовити букет</h2>
+
+          <!-- тема листа, який прийде на пошту -->
+          <input type="hidden" name="_subject" value="Нове замовлення з сайту Півонія">
+
+          <!-- пастка для спам-ботів, людина це поле не бачить -->
+          <input class="form__trap" type="text" name="_gotcha" tabindex="-1" autocomplete="off">
+
+          <fieldset class="form__group">
+            <legend class="form__legend">Ваші контакти</legend>
+
+            <label class="form__label" for="name">Ім'я</label>
+            <input class="form__field" type="text" id="name" name="name"
+                   placeholder="Олена" autocomplete="name" required>
+
+            <label class="form__label" for="phone">Телефон</label>
+            <input class="form__field" type="tel" id="phone" name="phone"
+                   placeholder="+380671234567" autocomplete="tel"
+                   pattern="\+?[0-9]{10,13}"
+                   title="Введіть номер у форматі +380671234567" required>
+
+            <label class="form__label" for="email">Пошта</label>
+            <input class="form__field" type="email" id="email" name="email"
+                   placeholder="olena@gmail.com" autocomplete="email">
+          </fieldset>
+
+          <fieldset class="form__group">
+            <legend class="form__legend">Букет і доставка</legend>
+
+            <label class="form__label" for="bouquet">Букет</label>
+            <select class="form__field" id="bouquet" name="bouquet" required>
+              <option value="">Оберіть букет</option>
+              <option value="nizhnist">«Ніжність», 1 450 грн</option>
+              <option value="ranok">«Ранок у Львові», 1 190 грн</option>
+              <option value="hmarynka">«Хмаринка», 1 690 грн</option>
+              <option value="pudra">«Пудра», 2 150 грн</option>
+              <option value="mama">«Для мами», 1 290 грн</option>
+              <option value="prosto">«Просто так», 890 грн</option>
+              <option value="florist">Нехай флористка збере на свій смак</option>
+            </select>
+
+            <label class="form__label" for="date">Дата доставки</label>
+            <input class="form__field" type="date" id="date" name="date" required>
+
+            <label class="form__label" for="address">Адреса</label>
+            <input class="form__field" type="text" id="address" name="address"
+                   placeholder="вул. Городоцька, 15, кв. 4" autocomplete="street-address">
+
+            <!-- один варіант з двох, тому однаковий name -->
+            <fieldset class="form__choices">
+              <legend class="form__label">Як з вами зв'язатися</legend>
+
+              <div class="form__choice">
+                <input type="radio" id="contact-call" name="contact" value="call" checked>
+                <label for="contact-call">Подзвонити</label>
+              </div>
+
+              <div class="form__choice">
+                <input type="radio" id="contact-chat" name="contact" value="chat">
+                <label for="contact-chat">Написати у Viber чи Telegram</label>
+              </div>
+            </fieldset>
+
+            <label class="form__label" for="note">Текст для листівки</label>
+            <textarea class="form__field" id="note" name="note" rows="4"
+                      maxlength="300" placeholder="Мамо, з днем народження!"></textarea>
+          </fieldset>
+
+          <div class="form__choice form__agree">
+            <input type="checkbox" id="agree" name="agree" required>
+            <label for="agree">Погоджуюсь на обробку персональних даних для доставки замовлення</label>
+          </div>
+
+          <button class="btn btn--primary form__submit" type="submit">Замовити букет</button>
+        </form>
+
+        <!-- таблиця з цінами на доставку -->
+        <div class="order__info">
+          <h3 class="order__title">Вартість доставки</h3>
+
+          <div class="table-wrap">
+            <table class="price-table">
+              <caption>Ціни актуальні з 1 грудня 2026 року</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Район</th>
+                  <th scope="col">Час</th>
+                  <th scope="col">Ціна</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Центр, Підзамче</th>
+                  <td>до 1 години</td>
+                  <td>100 грн</td>
+                </tr>
+                <tr>
+                  <th scope="row">Франківський, Залізничний</th>
+                  <td>до 2 годин</td>
+                  <td>150 грн</td>
+                </tr>
+                <tr>
+                  <th scope="row">Сихів, Личаків, Шевченківський</th>
+                  <td>до 2 годин</td>
+                  <td>180 грн</td>
+                </tr>
+                <tr>
+                  <th scope="row">Передмістя (до 15 км)</th>
+                  <td>до 3 годин</td>
+                  <td>250 грн</td>
+                </tr>
+                <tr>
+                  <th scope="row">Самовивіз</th>
+                  <td>з 9:00 до 21:00</td>
+                  <td>безкоштовно</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <p class="order__note">Замовлення від 1 000 грн доставляємо по Львову безкоштовно.</p>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- підвал -->
+  <footer class="footer" id="contacts">
+    <div class="container footer__inner">
+      <div class="footer__col">
+        <a class="logo logo--light" href="#">Півонія</a>
+        <p class="footer__text">Квіткова студія у Львові</p>
+        <p class="footer__text">Instagram: @pivonia.lviv</p>
+      </div>
+
+      <div class="footer__col">
+        <h3 class="footer__title">Контакти</h3>
+        <p class="footer__text">вул. Князя Романа, 12, Львів</p>
+        <p class="footer__text">+38 (067) 123-45-67</p>
+        <p class="footer__text">Щодня 9:00–21:00</p>
+        <p class="footer__text">Viber · Telegram</p>
+      </div>
+
+      <div class="footer__col footer__map">Карта</div>
+    </div>
+
+    <div class="container">
+      <p class="footer__copy">© 2026 Півонія</p>
+    </div>
+  </footer>
+
+</body>
+</html>

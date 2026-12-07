@@ -1,0 +1,10 @@
+# службові файли macOS
+.DS_Store
+
+# службові файли Windows
+Thumbs.db
+desktop.ini
+
+# налаштування редактора
+.vscode/
+.idea/
